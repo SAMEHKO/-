@@ -2,7 +2,8 @@
   "name": "تواصل - تطبيق الدردشة السحابي",
   "short_name": "تواصل",
   "description": "تطبيق دردشة فورية متعدد المشتركين يدعم الصور والفيديوهات على أندرويد 12 إلى 16",
-  "start_url": "./index.html",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#008069",
   "theme_color": "#008069",
@@ -11,10 +12,21 @@
   "lang": "ar",
   "icons": [
     {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
       "src": "./icon.svg",
       "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "type": "image/svg+xml"
     }
   ]
 }
